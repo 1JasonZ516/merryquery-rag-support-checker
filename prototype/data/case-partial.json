@@ -1,0 +1,52 @@
+{
+  "case_id": "SYN-03",
+  "query": "Can I submit Project 1 late, and what happens after 24 hours?",
+  "chunks": [
+    {
+      "chunk_id": "SYN-03-C1",
+      "chunk_text": "Project 1 submissions received within 24 hours after the deadline are accepted with a 10% deduction.",
+      "source": {
+        "source_id": "SYN-PROJECT-POLICY",
+        "source_title": "Synthetic Project Policy",
+        "page_or_section": "Late Work",
+        "version": "1.0",
+        "date": null,
+        "synthetic": true
+      },
+      "rank": 1,
+      "retrieval_score": 0.91,
+      "retrieval_score_type": "synthetic"
+    },
+    {
+      "chunk_id": "SYN-03-C2",
+      "chunk_text": "A Project 1 submission less than 24 hours late receives a 10% deduction.",
+      "source": {
+        "source_id": "SYN-PROJECT1-FAQ",
+        "source_title": "Synthetic Project 1 FAQ",
+        "page_or_section": "Late Submission",
+        "version": "1.0",
+        "date": null,
+        "synthetic": true
+      },
+      "rank": 2,
+      "retrieval_score": 0.84,
+      "retrieval_score_type": "synthetic"
+    },
+    {
+      "chunk_id": "SYN-03-C3",
+      "chunk_text": "Project 1 is due on Friday at 11:59 PM.",
+      "source": {
+        "source_id": "SYN-COURSE-CALENDAR",
+        "source_title": "Synthetic Course Calendar",
+        "page_or_section": "Project Dates",
+        "version": "1.0",
+        "date": null,
+        "synthetic": true
+      },
+      "rank": 3,
+      "retrieval_score": 0.62,
+      "retrieval_score_type": "synthetic"
+    }
+  ],
+  "synthetic": true
+}

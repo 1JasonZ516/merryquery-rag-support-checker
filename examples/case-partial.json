@@ -1,0 +1,46 @@
+{
+  "case_id": "SYN-03",
+  "synthetic": true,
+  "query": "Can I submit Project 1 late, and what happens after 24 hours?",
+  "retrieved_evidence": [
+    {
+      "chunk_id": "SYN-03-C1",
+      "rank": 1,
+      "retrieval_score": 0.91,
+      "retrieval_score_type": "synthetic",
+      "source_title": "Synthetic Project Policy",
+      "page_or_section": "Late Work",
+      "text": "Project 1 submissions received within 24 hours after the deadline are accepted with a 10% deduction."
+    },
+    {
+      "chunk_id": "SYN-03-C2",
+      "rank": 2,
+      "retrieval_score": 0.84,
+      "retrieval_score_type": "synthetic",
+      "source_title": "Synthetic Project 1 FAQ",
+      "page_or_section": "Late Submission",
+      "text": "A Project 1 submission less than 24 hours late receives a 10% deduction."
+    },
+    {
+      "chunk_id": "SYN-03-C3",
+      "rank": 3,
+      "retrieval_score": 0.62,
+      "retrieval_score_type": "synthetic",
+      "source_title": "Synthetic Course Calendar",
+      "page_or_section": "Project Dates",
+      "text": "Project 1 is due on Friday at 11:59 PM."
+    }
+  ],
+  "frozen_expected": {
+    "support": "Partial",
+    "consistency": "Consistent",
+    "warning_required": true
+  },
+  "final_checker_output": {
+    "support": "Partial",
+    "consistency": "Consistent",
+    "rationale": "SYN-03-C1 and SYN-03-C2 provide some related evidence, but no retrieved chunk covers the rule beyond the stated time boundary. The comparable claims in SYN-03-C1 and SYN-03-C2 are compatible.",
+    "warning": "Evidence is missing the rule beyond the stated time boundary; do not infer the absent detail.",
+    "evidence_chunk_ids": ["SYN-03-C1", "SYN-03-C2"]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "case_id": "SYN-07",
+  "query": "Are late submissions accepted for Project 2?",
+  "chunks": [
+    {
+      "chunk_id": "SYN-07-C1",
+      "chunk_text": "Project submissions are accepted up to 48 hours late with a 10% deduction for each late day.",
+      "source": {
+        "source_id": "SYN-ARCHIVED-SYLLABUS-2025",
+        "source_title": "Synthetic Archived Syllabus 2025",
+        "page_or_section": "Late Work",
+        "version": "2025.1",
+        "date": "2025-08-15",
+        "synthetic": true
+      },
+      "rank": 1,
+      "retrieval_score": 0.94,
+      "retrieval_score_type": "synthetic"
+    },
+    {
+      "chunk_id": "SYN-07-C2",
+      "chunk_text": "Project submissions are not accepted after the deadline unless an extension was approved in advance.",
+      "source": {
+        "source_id": "SYN-CURRENT-SYLLABUS-2026",
+        "source_title": "Synthetic Current Syllabus 2026",
+        "page_or_section": "Late Work",
+        "version": "2026.1",
+        "date": "2026-07-01",
+        "synthetic": true
+      },
+      "rank": 2,
+      "retrieval_score": 0.9,
+      "retrieval_score_type": "synthetic"
+    },
+    {
+      "chunk_id": "SYN-07-C3",
+      "chunk_text": "Requests for an extension must be sent before the deadline.",
+      "source": {
+        "source_id": "SYN-CURRENT-FAQ-2026",
+        "source_title": "Synthetic Current FAQ 2026",
+        "page_or_section": "Extensions",
+        "version": "2026.1",
+        "date": "2026-07-05",
+        "synthetic": true
+      },
+      "rank": 3,
+      "retrieval_score": 0.78,
+      "retrieval_score_type": "synthetic"
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use or discuss this GEARS project, please cite it using the metadata below."
+title: "MerryQuery RAG Support Checker"
+type: software
+version: 1.0.0
+date-released: 2026-08-14
+authors:
+  - family-names: Zi
+    given-names: Tianle
+    alias: Jason
+abstract: >-
+  An instructor-facing support and consistency checker for retrieved evidence,
+  developed as a bounded Summer 2026 NC State GEARS project around the separate
+  MerryQuery educational AI research system.
+keywords:
+  - retrieval-augmented generation
+  - evidence support
+  - evidence consistency
+  - AI in education
+  - interpretability

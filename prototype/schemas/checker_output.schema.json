@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "checker_output.schema.json",
+  "title": "Standalone RAG Support Checker Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "support",
+    "consistency",
+    "rationale",
+    "warning",
+    "evidence_chunk_ids",
+    "synthetic",
+    "prototype_version",
+    "run_id",
+    "run_timestamp"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "support": {
+      "enum": ["Sufficient", "Partial", "Insufficient"]
+    },
+    "consistency": {
+      "enum": ["Consistent", "Conflicting", "Not Assessable"]
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "warning": {
+      "type": ["string", "null"]
+    },
+    "evidence_chunk_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "synthetic": {
+      "const": true
+    },
+    "prototype_version": {
+      "const": "standalone-mvp-v1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "case_id": "SYN-07",
+  "synthetic": true,
+  "query": "Are late submissions accepted for Project 2?",
+  "retrieved_evidence": [
+    {
+      "chunk_id": "SYN-07-C1",
+      "rank": 1,
+      "retrieval_score": 0.94,
+      "retrieval_score_type": "synthetic",
+      "source_title": "Synthetic Archived Syllabus 2025",
+      "page_or_section": "Late Work",
+      "version": "2025.1",
+      "date": "2025-08-15",
+      "text": "Project submissions are accepted up to 48 hours late with a 10% deduction for each late day."
+    },
+    {
+      "chunk_id": "SYN-07-C2",
+      "rank": 2,
+      "retrieval_score": 0.90,
+      "retrieval_score_type": "synthetic",
+      "source_title": "Synthetic Current Syllabus 2026",
+      "page_or_section": "Late Work",
+      "version": "2026.1",
+      "date": "2026-07-01",
+      "text": "Project submissions are not accepted after the deadline unless an extension was approved in advance."
+    },
+    {
+      "chunk_id": "SYN-07-C3",
+      "rank": 3,
+      "retrieval_score": 0.78,
+      "retrieval_score_type": "synthetic",
+      "source_title": "Synthetic Current FAQ 2026",
+      "page_or_section": "Extensions",
+      "version": "2026.1",
+      "date": "2026-07-05",
+      "text": "Requests for an extension must be sent before the deadline."
+    }
+  ],
+  "frozen_expected": {
+    "support": "Partial",
+    "consistency": "Conflicting",
+    "warning_required": true
+  },
+  "final_checker_output": {
+    "support": "Partial",
+    "consistency": "Conflicting",
+    "rationale": "SYN-07-C1 and SYN-07-C2 make materially incompatible claims about the same rule, so the retrieved evidence supports only a partial assessment.",
+    "warning": "Conflicting evidence requires instructor review; it does not establish that an answer is wrong.",
+    "evidence_chunk_ids": ["SYN-07-C1", "SYN-07-C2"]
+  }
+}

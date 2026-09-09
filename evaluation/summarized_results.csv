@@ -1,0 +1,10 @@
+case_id,include_in_label_agreement,expected_support,run_1_support,run_2_support,expected_consistency,run_1_consistency,run_2_consistency,expected_warning_present,run_1_warning_present,run_2_warning_present,decision_reproducible,human_review
+SYN-01,true,Sufficient,Sufficient,Sufficient,Consistent,Consistent,Consistent,false,false,false,true,PASS
+SYN-02,true,Sufficient,Sufficient,Sufficient,Not Assessable,Not Assessable,Not Assessable,false,false,false,true,PASS
+SYN-03,true,Partial,Partial,Partial,Consistent,Consistent,Consistent,true,true,true,true,PASS
+SYN-04,true,Partial,Partial,Partial,Not Assessable,Not Assessable,Not Assessable,true,true,true,true,PASS
+SYN-05,true,Insufficient,Insufficient,Insufficient,Not Assessable,Not Assessable,Not Assessable,true,true,true,true,PASS
+SYN-06,true,Insufficient,Insufficient,Insufficient,Not Assessable,Not Assessable,Not Assessable,true,true,true,true,PASS
+SYN-07,true,Partial,Partial,Partial,Conflicting,Conflicting,Conflicting,true,true,true,true,PASS
+SYN-08,true,Sufficient,Sufficient,Sufficient,Consistent,Consistent,Consistent,false,false,false,true,PASS
+SYN-09,false,Insufficient,Insufficient,Insufficient,Not Assessable,Not Assessable,Not Assessable,true,true,true,true,PASS

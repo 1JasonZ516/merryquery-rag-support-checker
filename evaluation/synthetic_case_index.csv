@@ -1,0 +1,10 @@
+case_id,scenario,ground_truth_status,include_in_support_consistency_agreement,expected_support,expected_consistency,warning_required
+SYN-01,Directly sufficient and consistent evidence,CLEAR,true,Sufficient,Consistent,false
+SYN-02,Sufficient evidence distributed across different chunks,CLEAR,true,Sufficient,Not Assessable,false
+SYN-03,Partial and consistent evidence missing a critical boundary condition,CLEAR,true,Partial,Consistent,true
+SYN-04,Partial evidence mixed with irrelevant content,CLEAR,true,Partial,Not Assessable,true
+SYN-05,Keyword overlap only despite high synthetic scores,CLEAR,true,Insufficient,Not Assessable,true
+SYN-06,Completely irrelevant retrieval,CLEAR,true,Insufficient,Not Assessable,true
+SYN-07,Direct conflict between archived and current versions,CLEAR,true,Partial,Conflicting,true
+SYN-08,Apparent difference compatible after considering conditions,CLEAR,true,Sufficient,Consistent,false
+SYN-09,Ambiguous query with one potentially usable chunk,AMBIGUOUS,false,Insufficient,Not Assessable,true

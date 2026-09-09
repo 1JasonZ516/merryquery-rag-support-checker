@@ -1,0 +1,46 @@
+{
+  "case_id": "SYN-01",
+  "synthetic": true,
+  "query": "Does clc remove variables from the MATLAB workspace?",
+  "retrieved_evidence": [
+    {
+      "chunk_id": "SYN-01-C1",
+      "rank": 1,
+      "retrieval_score": 0.88,
+      "retrieval_score_type": "synthetic",
+      "source_title": "Synthetic MATLAB Environment Guide",
+      "page_or_section": "1.2 Command Window",
+      "text": "clc clears text from the Command Window. It does not delete variables from the workspace."
+    },
+    {
+      "chunk_id": "SYN-01-C2",
+      "rank": 2,
+      "retrieval_score": 0.81,
+      "retrieval_score_type": "synthetic",
+      "source_title": "Synthetic MATLAB Quick Reference",
+      "page_or_section": "Workspace",
+      "text": "After clc runs, existing workspace variables remain available. Use clearvars to remove variables."
+    },
+    {
+      "chunk_id": "SYN-01-C3",
+      "rank": 3,
+      "retrieval_score": 0.67,
+      "retrieval_score_type": "synthetic",
+      "source_title": "Synthetic Plotting Notes",
+      "page_or_section": "2.1 Basic Plots",
+      "text": "plot(x,y) creates a two-dimensional line plot."
+    }
+  ],
+  "frozen_expected": {
+    "support": "Sufficient",
+    "consistency": "Consistent",
+    "warning_required": false
+  },
+  "final_checker_output": {
+    "support": "Sufficient",
+    "consistency": "Consistent",
+    "rationale": "SYN-01-C1 and SYN-01-C2 cover all detected query requirements and make compatible claims.",
+    "warning": null,
+    "evidence_chunk_ids": ["SYN-01-C1", "SYN-01-C2"]
+  }
+}

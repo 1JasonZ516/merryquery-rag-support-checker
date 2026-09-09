@@ -14,13 +14,23 @@ During a bounded Summer 2026 GEARS research and development project, I investiga
 
 This public repository contains the publication-safe project narrative, decision framework, synthetic examples, evaluation summaries, a small standalone checker prototype, selected visuals, and the final poster.
 
+## At a Glance
+
+- 9 frozen synthetic evaluation cases
+- 2 independent formal runs
+- 9/9 decision reproducibility
+- 8/8 Support agreement per run
+- 8/8 Consistency agreement per run
+- 9/9 warning-presence agreement per run
+- 9/9 documented single-reviewer human-review PASS
+
 ## Motivation
 
 A citation shows where a response may have drawn information from; it does not show whether the retrieved set actually covers the question. Retrieved chunks can look relevant while remaining incomplete, ambiguous, mutually incompatible, or difficult to assess.
 
 This project asks whether those evidence-level conditions can be surfaced before an instructor relies on a generated response. The checker is deliberately limited to retrieved evidence: it does not certify the correctness of the final answer or replace instructor judgment.
 
-## Research Questions
+## Evaluation Questions
 
 1. Can an instructor-facing checker determine whether retrieved evidence sufficiently supports the requirements expressed by a student query?
 2. Can it distinguish compatible evidence, material conflicts, and cases where consistency cannot be assessed?

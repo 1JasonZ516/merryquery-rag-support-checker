@@ -39,3 +39,7 @@ The public artifacts permit inspection of the final rules, representative synthe
 ## Future directions
 
 Appropriate next steps include independent instructor review, a larger and more diverse case set, explicit testing of retrieval failure modes, evaluation across multiple courses and document types, and comparison between deterministic and model-assisted judgment under a clearly defined privacy protocol.
+
+## Prototype maintenance
+
+Two code-level items remain for a future release: an unreachable warning fallback and plural wording in the rationale for some single-chunk cases. The current implementation and frozen outputs are preserved. A later change should add focused regression tests and identify the prototype version used for any new results.

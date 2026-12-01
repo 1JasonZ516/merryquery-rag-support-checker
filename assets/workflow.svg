@@ -19,12 +19,13 @@
   <text x="75" y="160" class="group" fill="#245a73">Existing MerryQuery RAG pipeline</text>
   <rect x="885" y="130" width="660" height="44" rx="10" fill="#feeaea"/>
   <text x="905" y="160" class="group" fill="#991b1b">Added by this GEARS project</text>
+  <rect x="885" y="198" width="620" height="154" rx="18" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="8 5"/>
   <g filter="url(#shadow)">
     <rect x="55" y="220" width="175" height="110" rx="16" class="existing"/>
     <rect x="265" y="220" width="175" height="110" rx="16" class="existing"/>
     <rect x="475" y="220" width="175" height="110" rx="16" class="existing"/>
     <rect x="685" y="220" width="175" height="110" rx="16" class="existing"/>
-    <rect x="895" y="220" width="175" height="110" rx="16" class="existing"/>
+    <rect x="895" y="220" width="175" height="110" rx="16" class="added"/>
     <rect x="1105" y="220" width="175" height="110" rx="16" class="added"/>
     <rect x="1315" y="220" width="175" height="110" rx="16" class="added"/>
   </g>

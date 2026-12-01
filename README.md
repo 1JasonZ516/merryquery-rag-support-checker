@@ -1,6 +1,8 @@
 # MerryQuery RAG Support Checker
 
-During the Summer 2026 NC State GEARS Online Program, I built an instructor-facing checker that asks whether retrieved evidence covers a student's question and whether comparable claims agree. The checker records its assessment in a per-turn Query Trace so instructors can inspect the evidence behind a response.
+During the Summer 2026 NC State GEARS program, I developed a deterministic checker for assessing the support and consistency of retrieved evidence in educational RAG. I also implemented per-turn Query Trace persistence and an instructor-facing review interface in the local MerryQuery development environment.
+
+This repository presents the standalone checker, its frozen synthetic evaluation, and selected artifacts from the integration work.
 
 [Run the checker](#quick-start) · [Inspect the evaluation](#evaluation)
 
@@ -15,11 +17,15 @@ During the Summer 2026 NC State GEARS Online Program, I built an instructor-faci
 
 The checker receives the student query and the final ordered retrieved chunks. Support records query requirement coverage as `Sufficient`, `Partial`, or `Insufficient`. Consistency compares claims on the same point and records `Consistent`, `Conflicting`, or `Not Assessable`. A material conflict caps Support at `Partial`. A warning is required when Support is below `Sufficient` or Consistency is `Conflicting`. The [decision framework](docs/system_design.md) defines the cases in detail.
 
-![Workflow from retrieved chunks to instructor Query Trace](assets/workflow.svg)
+![Existing MerryQuery retrieval pipeline and the GEARS support checker, stored Query Trace, and instructor review](assets/workflow.svg)
 
-The local integration stores the query, checker decisions, rationale, warning, and retrieval provenance. Staff open the persisted trace without rerunning retrieval. The screenshot shows a local test with a synthetic document and redacted identity.
+*The checker assesses the student query and retrieved chunks. In the local integration, instructors can inspect the saved per-turn Query Trace alongside the retrieved evidence.*
 
-![Instructor Query Trace in a synthetic local development test](assets/query-trace.png)
+The local integration stores the query, checker decisions, rationale, warning, and retrieval provenance. Staff open the persisted trace without rerunning retrieval.
+
+[![Instructor Query Trace from a local test with a synthetic document and a redacted identity](assets/query-trace.png)](assets/query-trace.png)
+
+*Historical local integration validation with a synthetic test document and a redacted identity. Open the image for the full-size trace.*
 
 ## Evaluation
 
@@ -40,11 +46,13 @@ SYN-09 is a pre-registered ambiguous-reference case. Both runs executed it and i
 
 The project author reviewed both outputs for each case, including rationale grounding, evidence gaps, and cited chunks. Agreement measures performance on this curated synthetic suite. Production accuracy and student outcomes fall outside the evaluation.
 
-![Summary of the two frozen synthetic evaluation runs](assets/evaluation-summary.png)
+[View the full-size summary of the two frozen synthetic evaluation runs](assets/evaluation-summary.png).
 
 ## Quick Start
 
 The public [prototype](prototype/) runs with Python 3.11 or newer and has no third-party dependencies.
+
+Run the standalone CLI on one of the three public fixtures in [`prototype/data/`](prototype/data/). The files in [`examples/`](examples/) pair representative inputs with frozen expectations and recorded outputs. The [evaluation records](evaluation/) document the full nine-case synthetic suite. The three public fixtures provide an executable subset.
 
 ```bash
 cd prototype

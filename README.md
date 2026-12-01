@@ -1,5 +1,7 @@
 # MerryQuery RAG Support Checker
 
+[![Prototype smoke tests](https://github.com/1JasonZ516/merryquery-rag-support-checker/actions/workflows/smoke.yml/badge.svg?branch=main)](https://github.com/1JasonZ516/merryquery-rag-support-checker/actions/workflows/smoke.yml)
+
 During the Summer 2026 NC State GEARS program, I developed a deterministic checker for assessing the support and consistency of retrieved evidence in educational RAG. I also implemented per-turn Query Trace persistence and an instructor-facing review interface in the local MerryQuery development environment.
 
 This repository presents the standalone checker, its frozen synthetic evaluation, and selected artifacts from the integration work.

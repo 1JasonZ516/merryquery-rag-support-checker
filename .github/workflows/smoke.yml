@@ -1,0 +1,53 @@
+name: Prototype smoke tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.11"
+      - name: Run unit tests
+        working-directory: prototype
+        run: python -B -m unittest -v test_smoke.py
+      - name: Check the three public CLI fixtures against recorded outputs
+        working-directory: prototype
+        run: |
+          python -B - <<'PYTHON'
+          import json
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          for filename in ("case-sufficient.json", "case-partial.json", "case-conflicting.json"):
+              example = json.loads((Path("../examples") / filename).read_text(encoding="utf-8"))
+              run_id = f"CI:{filename}"
+              timestamp = "2026-08-06T08:56:44Z"
+              result = subprocess.run(
+                  [sys.executable, "-B", "-m", "src.checker",
+                   "--input", str(Path("data") / filename),
+                   "--run-id", run_id, "--run-timestamp", timestamp],
+                  check=True, capture_output=True, text=True,
+              )
+              actual = json.loads(result.stdout)
+              expected = example["final_checker_output"] | {
+                  "case_id": example["case_id"], "synthetic": True,
+                  "run_id": run_id, "run_timestamp": timestamp,
+              }
+              for key, value in expected.items():
+                  if key not in actual or actual[key] != value:
+                      raise SystemExit(f"{filename}: {key} differs from the recorded contract")
+              print(f"Verified {filename} ({actual['case_id']})")
+          PYTHON

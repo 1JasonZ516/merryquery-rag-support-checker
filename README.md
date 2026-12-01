@@ -19,13 +19,15 @@ The checker receives the student query and the final ordered retrieved chunks. S
 
 ![Existing MerryQuery retrieval pipeline and the GEARS support checker, stored Query Trace, and instructor review](assets/workflow.svg)
 
-*The checker assesses the student query and retrieved chunks. In the local integration, instructors can inspect the saved per-turn Query Trace alongside the retrieved evidence.*
+*The diagram shows the order of the local review workflow. The checker takes the student query and ordered retrieval chunks as inputs. Instructors inspect the saved Query Trace alongside the retrieved evidence.*
 
 The local integration stores the query, checker decisions, rationale, warning, and retrieval provenance. Staff open the persisted trace without rerunning retrieval.
 
 [![Instructor Query Trace from a local test with a synthetic document and a redacted identity](assets/query-trace.png)](assets/query-trace.png)
 
 *Historical local integration validation with a synthetic test document and a redacted identity. Open the image for the full-size trace.*
+
+[View retrieved chunk provenance](assets/evidence-chunk.png)
 
 ## Evaluation
 
